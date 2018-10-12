@@ -35,7 +35,7 @@ Q-Learning is a Reinforcement Learning algorithm. Therefore, it follows the same
 # Application of Q-Learning algorithm with E-greedy strategy in a fire evacuation for a simulated floor
 ## (example's results)
 ### Short summary
-**Python** >3.0 code presented in self explicating **jupyter notebook** format of how to build and apply the **Q-Learning** (**e-greedy**) algorithm (**Reinforcement Learning**) to escape from a **maze** with fire and obstacles. The maze is a 2D list which simulates a grided floor. The learning time, for a 20x20 size (**400 states**) and a range of **8 actions** (directions), is approximately **4 minutes** thanks to the hashed searching.
+The maze is a 2D list which simulates a grided burning room surrounded by walls and spread obstacles. The agent must reach the exit gate 'x' avoiding the fire and the obstacles through the shortest path. The learning time, for a 20x20 size (**400 states**) and a range of **8 actions** (directions), is approximately **4 minutes** thanks to the hashed searching.
 
 ### Brief visual understanding:
 **Basic information** to understand this example's content:
