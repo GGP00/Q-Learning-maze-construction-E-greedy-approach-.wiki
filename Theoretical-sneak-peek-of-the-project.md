@@ -60,8 +60,8 @@ Q-Learning is a Reinforcement Learning algorithm. Therefore, it follows the same
 
 **Output data** once learned and inferred the optimum escaping route, here is an example:
 
-* EXIT 'X' REACHED:
-* STARTING POINT: (1,1)
+* EXIT 'X' REACHED!!
+* Starting point: (1,1)
 * INFERRED OPTIMAL ROUTE ('@'): [(2, 2), (3, 2), (4, 2), (5, 3), (6, 3), (7, 4), (8, 5), (9, 4), (10, 4), (11, 4), (12, 5), (13, 4), (14, 3), (15, 3), (16, 4), (17, 4), (18, 5), (19, 4)]
 
 ***
