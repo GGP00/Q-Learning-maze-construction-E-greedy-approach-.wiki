@@ -9,17 +9,17 @@ Non technical explanation of the learning process with a simile:
 > _Let's imagine a man (**agent**) lost in the jungle (**environment**). In order to survive the man (by means of his **actions**) decides to **explore** his surroundings as **trial and error** in search of feeding resources (**rewards**). As the man walks through the jungle and generates experience (**Bellman's equation**), he learns from his mistakes how to avoid dangers (**negative rewards**) and learns from his success: finding food (**positive reward**). As a rational being, he starts to **exploit** that knowledge (**Q-table**), that is, he utilizes the best way of survive in the jungle (**optimal policy**) in order to maximize its benefits (maximize the environment's reward (**optimization's problem**)._
 
 Q-Learning is a Reinforcement Learning algorithm. Therefore, it follows the same structure:
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/RL.png)
+![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/RL.png)
 
  First the environment receives an external status and hands it to the agent. Then the agent provides a certain action (denoted as **a**) to the environment and computes its next state. Finally, the environment collects the
  information associated with that state, and gives back to the agent the current achieved state and its related reward (referred to as **s** and **r** respectively). 
 
 * The environment is composed of several states that fit the Markov Decision Process framework:
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/MDP.png)
+![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/MDP.png)
  The action is the trigger that leads to the next state. That is to say, the transition between states will depend both on the current state and on the actions allowed. 
 
 * The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/Bellman.png)
+![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/Bellman.png)
 
  Before starting the explanation of equation, let's clarify the used notation **n**, **p** and
  **o** sub symbol's mean as _new_, _previous_ and _observed_ respectively. To begin with, all the
