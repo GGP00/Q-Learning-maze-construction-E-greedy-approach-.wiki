@@ -19,8 +19,7 @@ to the summation of the inmediate state reward and the discounted optimal state-
 function of the next state, where the input action leads to.
 
 * The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/Bellman.png)
-
+![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/Bellman.png) 
  Before starting the explanation of equation, let's clarify the used notation **n**, **p** and
  **o** sub symbol's mean as _new_, _previous_ and _observed_ respectively. To begin with, all the
  **Q(s; a)** pairs are initialized to the same neutral value in order to build a fair and accurate
