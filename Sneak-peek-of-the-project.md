@@ -21,19 +21,19 @@ Q-Learning is a Reinforcement Learning algorithm. Therefore, it follows the same
 * The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/Bellman.png)
 
- Before starting the explanation of equation, let's clarify the used notation **n**, **p** and`
- **o** sub symbol's mean as _new_, _previous_ and _observed_ respectively. To begin with, all the`
- **Q(s; a)** pairs are initialized to the same neutral value in order to build a fair and accurate`
- quality value distribution of the environment. The left side of the equation represents the`
- pair state-action Q function **Qn(s; a)** that is going to be updated. This value is equal to`
- the summation of the previous stored same state-action Q function pair **Qp(s; a)** and the`
- observation of the next state's **Qo(s; a)**. In order to optimize the learning, **Qp(s; a)** will`
- be given more weight as the agent accumulates more experience. For this purpose it will be`
+ Before starting the explanation of equation, let's clarify the used notation **n**, **p** and
+ **o** sub symbol's mean as _new_, _previous_ and _observed_ respectively. To begin with, all the
+ **Q(s; a)** pairs are initialized to the same neutral value in order to build a fair and accurate
+ quality value distribution of the environment. The left side of the equation represents the
+ pair state-action Q function **Qn(s; a)** that is going to be updated. This value is equal to
+ the summation of the previous stored same state-action Q function pair **Qp(s; a)** and the
+ observation of the next state's **Qo(s; a)**. In order to optimize the learning, **Qp(s; a)** will
+ be given more weight as the agent accumulates more experience. For this purpose it will be
  multiplied by the **1-_alpha_** factor, where **_alpha_** is called learning rate. In the other hand, **Qo(s; a)**
- will have less relevance as the agent knows more about the environment. After each sample`
- finishes, **Qn(s; a)** happens to be **Qp(s; a)** and the process is repeated several times until`
- the **Q(s; a)** of that pair state-action converges to the value which most truly represent its`
- suitability.`
+ will have less relevance as the agent knows more about the environment. After each sample
+ finishes, **Qn(s; a)** happens to be **Qp(s; a)** and the process is repeated several times until
+ the **Q(s; a)** of that pair state-action converges to the value which most truly represent its
+ suitability.
 
 
 
