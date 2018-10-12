@@ -4,6 +4,10 @@
 **Python** >3.0 code presented in self explicating **jupyter notebook** format of how to build and apply the **Q-Learning** (**e-greedy**) algorithm (**Reinforcement Learning**) to escape from a **maze** with fire and obstacles. The maze is a 2D list which simulates a grided floor. The learning time, for a 20x20 size (**400 states**) and a range of **8 actions** (directions), is approximately **4 minutes** thanks to the hashed searching.
 
 ### Minimum theory idea:
+
+Non technical explanation of the learning process with a simile:
+_Let's imagine a man (**agent**) lost in the jungle (**environment**). In order to survive the man (by means of his **actions**) decides to **explore** his surroundings as **trial and error** in search of feeding resources (**rewards**). As the man walks through the jungle and generates experience (**Bellman's equation**), he learns from his mistakes how to avoid dangers (**negative rewards**) and learns from his success finding food (**positive reward**). As a rational being, he starts to **exploit** that knowledge (**Q-table**), that is, he utilizes the best way of survive in the jungle (**optimal policy**) in order to maximize the environment's reward. (**optimization's problem**)._
+
 Q-Learning is a Reinforcement Learning algorithm. Therefore, it follows the same structure:
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/RL.png)
 
@@ -25,7 +29,7 @@ pair state-action Q function **Qn(s; a)** that is going to be updated. This valu
 the summation of the previous stored same state-action Q function pair **Qp(s; a)** and the
 observation of the next state's **Qo(s; a)**. In order to optimize the learning, **Qp(s; a)** will
 be given more weight as the agent accumulates more experience. For this purpose it will be
-multiplied by the** 1-_alpha_** factor, where **_alpha_** is called learning rate. In the other hand, **Qo(s; a)**
+multiplied by the **1-_alpha_** factor, where **_alpha_** is called learning rate. In the other hand, **Qo(s; a)**
 will have less relevance as the agent knows more about the environment. After each sample
 finishes, **Qn(s; a)** happens to be **Qp(s; a)** and the process is repeated several times until
 the **Q(s; a)** of that pair state-action converges to the value which most truly represent its
