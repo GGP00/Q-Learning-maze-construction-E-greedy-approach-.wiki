@@ -13,7 +13,12 @@ Q-Learning is a Reinforcement Learning algorithm. Therefore, it follows the same
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/MDP.png)
  The action is the trigger that leads to the next state. That is to say, the transition between states will depend both on the current state and on the actions allowed. 
 
-* The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
+*The Q-function: Q(s; a) recieves the current agent's state and a certain action about to take. Its output is known as quality value, as it measures the quality or convenience
+that the chosen action implies to the agent in its state when solving the problem. It is equal
+to the summation of the inmediate state reward and the discounted optimal state-value
+function of the next state, where the input action leads to.
+
+*The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/Bellman.png)
 
  Before starting the explanation of equation, let's clarify the used notation **n**, **p** and
