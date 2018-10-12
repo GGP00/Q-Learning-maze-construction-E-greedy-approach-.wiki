@@ -10,7 +10,7 @@ Q-Learning is an Reinforcement Learning algorithm. Therefore it follows the same
 First the environment receives an external status and hands it to the agent. Then the agent provides a certain action (denoted as **a**) to the environment and computes its next state. Finally, the environment collects the
 information associated with that state, and gives back to the agent the current achieved state and its related reward (referred to as **s** and **r** respectively). 
 
-*The agent is the algorithm itself which uses its learning skills (through** Bellman's equation**):
+*The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/Bellman.png)
 
 Before starting the explanation of equation,let's clarify the used notation **n**, **p** and
