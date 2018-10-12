@@ -1,4 +1,4 @@
-# Application of Q-Learning algorithm in a fire evacuation for a simulated floor
+# Application of Q-Learning algorithm with E-greedy strategy in a fire evacuation for a simulated floor
 
 ### Short summary:
 Python >3.0 code of how to build and apply the Q-Learning algorithm (Reinforcement Learning) to escape from a maze with fire and obstacles. The maze is a 2D list which simulates a grided floor. The learning time, for a 20x20 size and a range of 8 actions (directions), is approximately 4 minutes thanks to the hashed searching.
@@ -11,7 +11,11 @@ Python >3.0 code of how to build and apply the Q-Learning algorithm (Reinforceme
 * Obstacles represented as 'o'
 * Gate, exit or goal of the floor written as 'X'
 * The empty space is represented as '*'
-* Actions: up, down, rigth, left, up-left, down-left, up-rigth and down-rigth.
+
+* Actions: up, down, right, left, up-left, down-left, upright and downright.
+
+* Training starting from (1,1) which is zoomed in the left top corner.
+* 2099 steps for training process.
 
 **Input data** from which to learn (or technically said 'environment with its Markov's States'):
 
@@ -19,7 +23,7 @@ Python >3.0 code of how to build and apply the Q-Learning algorithm (Reinforceme
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/input.png)
 ***
 
-**Output data** once learned and inferred the optimous escaping route, here is an example:
+**Output data** once learned and inferred the optimum escaping route, here is an example:
 
 * EXIT 'X' REACHED:
 * STARTING POINT: (1,1)
