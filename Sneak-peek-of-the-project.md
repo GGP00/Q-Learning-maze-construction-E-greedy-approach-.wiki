@@ -16,7 +16,7 @@ Python >3.0 code of how to build and apply the Q-Learning algorithm (Reinforceme
 **Input data** from which to learn:
 
 ***
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/output.png)
+![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/input.png)
 ***
 
 **Output data** once learned and inferred the optimous escaping route, here is an example:
@@ -26,6 +26,6 @@ Python >3.0 code of how to build and apply the Q-Learning algorithm (Reinforceme
 * INFERRED ROUTE ('@'): [(2, 2), (3, 2), (4, 2), (5, 3), (6, 3), (7, 4), (8, 5), (9, 4), (10, 4), (11, 4), (12, 5), (13, 4), (14, 3), (15, 3), (16, 4), (17, 4), (18, 5), (19, 4)]
 
 ***
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/input.png)
+![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/output.png)
 ***
 
