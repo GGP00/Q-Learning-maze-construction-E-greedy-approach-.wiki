@@ -3,7 +3,7 @@
 ### Short summary:
 **Python** >3.0 code presented in self explicating **jupyter notebook** format of how to build and apply the **Q-Learning** (**e-greedy**) algorithm (**Reinforcement Learning**) to escape from a **maze** with fire and obstacles. The maze is a 2D list which simulates a grided floor. The learning time, for a 20x20 size (**400 states**) and a range of **8 actions** (directions), is approximately **4 minutes** thanks to the hashed searching.
 
-### Minimum theory idea:
+### General theory idea:
 
 Non technical explanation of the learning process with a simile: 
 > _Let's imagine a man (**agent**) lost in the jungle (**environment**). In order to survive the man (by means of his **actions**) decides to **explore** his surroundings as **trial and error** in search of feeding resources (**rewards**). As the man walks through the jungle and generates experience (**Bellman's equation**), he learns from his mistakes how to avoid dangers (**negative rewards**) and learns from his success: finding food (**positive reward**). As a rational being, he starts to **exploit** that knowledge (**Q-table**), that is, he utilizes the best way of survive in the jungle (**optimal policy**) in order to maximize its benefits (maximize the environment's reward: **optimization's problem**)._
@@ -38,7 +38,7 @@ Q-Learning is a Reinforcement Learning algorithm. Therefore, it follows the same
 
 
 
-### Brief visual understanding:
+### Brief visual understanding of the Jupyter Notebook example's results:
 
 **Basic information** to understand this example's content:
 
