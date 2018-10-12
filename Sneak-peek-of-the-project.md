@@ -1,24 +1,24 @@
 # Application of Q-Learning algorithm with E-greedy strategy in a fire evacuation for a simulated floor
 
 ### Short summary:
-**Python** >3.0 code presented in self explicative **jupyter notebook** format of how to build and apply the **Q-Learning** (**e-greedy**) algorithm (**Reinforcement Learning**) to escape from a **maze** with fire and obstacles. The maze is a 2D list which simulates a grided floor. The learning time, for a 20x20 size (**400 states**) and a range of **8 actions** (directions), is approximately **4 minutes** thanks to the hashed searching.
+**Python** >3.0 code presented in self explicating **jupyter notebook** format of how to build and apply the **Q-Learning** (**e-greedy**) algorithm (**Reinforcement Learning**) to escape from a **maze** with fire and obstacles. The maze is a 2D list which simulates a grided floor. The learning time, for a 20x20 size (**400 states**) and a range of **8 actions** (directions), is approximately **4 minutes** thanks to the hashed searching.
 
 ### Minimum theory idea:
-Q-Learning is an Reinforcement Learning algorithm. Therefore it follows the same structure:
+Q-Learning is a Reinforcement Learning algorithm. Therefore, it follows the same structure:
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/RL.png)
 
 First the environment receives an external status and hands it to the agent. Then the agent provides a certain action (denoted as **a**) to the environment and computes its next state. Finally, the environment collects the
 information associated with that state, and gives back to the agent the current achieved state and its related reward (referred to as **s** and **r** respectively). 
 
-*The environment is make up of several states that fit the Markov Decision Process framework:
+* The environment is composed of several states that fit the Markov Decision Process framework:
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/MDP.png)
 The action is the trigger that leads to the next state. That is to say, the transition between states will depend both on the current state and on the actions allowed.
 
-*The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
+* The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/Bellman.png)
 
-Before starting the explanation of equation,let's clarify the used notation **n**, **p** and
-**o** subsymbol's mean as _new_, _previous_ and _observed_ respectively. To begin with, all the
+Before starting the explanation of equation, let's clarify the used notation **n**, **p** and
+**o** sub symbol's mean as _new_, _previous_ and _observed_ respectively. To begin with, all the
 **Q(s; a)** pairs are initialized to the same neutral value in order to build a fair and accurate
 quality value distribution of the environment. The left side of the equation represents the
 pair state-action Q function **Qn(s; a)** that is going to be updated. This value is equal to
