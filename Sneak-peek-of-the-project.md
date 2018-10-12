@@ -10,11 +10,15 @@ Q-Learning is an Reinforcement Learning algorithm. Therefore it follows the same
 First the environment receives an external status and hands it to the agent. Then the agent provides a certain action (denoted as **a**) to the environment and computes its next state. Finally, the environment collects the
 information associated with that state, and gives back to the agent the current achieved state and its related reward (referred to as **s** and **r** respectively). 
 
+*The environment is make up of several states that fit the Markov Decision Process framework:
+![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/MDP.png)
+The action is the trigger that leads to the next state. That is to say, the transition between states will depend both on the current state and on the actions allowed.
+
 *The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/Bellman.png)
 
 Before starting the explanation of equation,let's clarify the used notation **n**, **p** and
-**o** subsymbol's mean as _new_,_ previous_ and _observed_ respectively. To begin with, all the
+**o** subsymbol's mean as _new_, _previous_ and _observed_ respectively. To begin with, all the
 **Q(s; a)** pairs are initialized to the same neutral value in order to build a fair and accurate
 quality value distribution of the environment. The left side of the equation represents the
 pair state-action Q function **Qn(s; a)** that is going to be updated. This value is equal to
@@ -27,9 +31,7 @@ finishes, **Qn(s; a)** happens to be **Qp(s; a)** and the process is repeated se
 the **Q(s; a)** of that pair state-action converges to the value which most truly represent its
 suitability.
 
-*The environment is make up of several states that fit the Markov Decision Process framework:
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/MDP.png)
-The action is the trigger that leads to the next state. That is to say, the transition between states will depend both on the current state and on the actions allowed.
+
 
 
 ### Brief visual understanding:
