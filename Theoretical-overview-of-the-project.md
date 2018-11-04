@@ -69,6 +69,6 @@ the exploration as a random choice among actions or towards the exploitation, _e
 the maximum expected **Q(s, a)** pair. As the agent learns and gets more confident, _epsilon_
 decreases.
 The most commonly applied probability distribution starts at **_epsilon_ = 0.99** and at the start of
-each episode it is reduced by a factor of **0.99 divided by the number of trials **(episodes),
+each episode it is reduced by a factor of **0.99 divided by the number of trials** (episodes),
 until _epsilon_ reaches **0.1**. This non-zero range is necessary in case of non-static environments
 where the exploration must never end, in order to keep adapting to certain possible changes.
