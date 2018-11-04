@@ -1,4 +1,4 @@
-# General Q-Learning theory idea:
+## Q-Learning:
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/AI.png)
 
 Non technical explanation of the learning process with a simile: 
