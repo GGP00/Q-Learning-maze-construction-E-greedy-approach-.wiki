@@ -1,4 +1,4 @@
-### QLearning class:
+## QLearning class:
 
 This explanations will provide a better diagram’s pseudo code
 comprehension. Starting with the main ones:
@@ -23,9 +23,9 @@ mal policy.
 the maximum quality value in each state.
 • q_value_ascii_action: translates the resulted quality values into Unicode characters.
 In the jupyter notebook practical example there can be found another plotted sensibility convergence function.
-# Learning process:
+#### Learning process:
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/UML_learning.png) 
 
 
-# Inferring process:
+#### Inferring process:
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/UML_inferring.png) 
