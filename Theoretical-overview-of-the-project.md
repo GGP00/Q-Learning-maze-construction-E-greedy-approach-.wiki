@@ -50,8 +50,8 @@ resources. As the man walks through the jungle and generates experience, he lear
 avoid dangers while successfully finding food. As a rational being, he starts to exploit that
 knowledge, that is, he utilizes the optimal policy in order to maximize the environment’s
 reward. To sum up:
-*  **Exploration**: random choice of any of all the possible actions a in state s.
-*  **Exploitation**: choice of maximum **Q(s, a)** for all possible actions a in state s.
+*  **Exploration**: random choice of any of all the possible actions **a** in state **s**.
+*  **Exploitation**: choice of maximum **Q(s, a)** for all possible actions a in state **s**.
 
 There are several strategies to distribute the occurrence proportion between these two
 events. The choice among them depends on the problematic dealt with. The most commonly
@@ -69,6 +69,6 @@ the exploration as a random choice among actions or towards the exploitation, _e
 the maximum expected **Q(s, a)** pair. As the agent learns and gets more confident, _epsilon_
 decreases.
 The most commonly applied probability distribution starts at **_epsilon_ = 0.99** and at the start of
-each episode it is reduced by a factor of** 0.99 divided by the number of trials** (episodes),
+each episode it is reduced by a factor of **0.99 divided by the number of trials **(episodes),
 until _epsilon_ reaches **0.1**. This non-zero range is necessary in case of non-static environments
 where the exploration must never end, in order to keep adapting to certain possible changes.
