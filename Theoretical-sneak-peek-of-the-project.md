@@ -38,10 +38,6 @@ function of the next state, where the input action leads to.
  the **Q(s; a)** of that pair state-action converges to the value which most truly represent its
  suitability.
 
-### 'Know-how' of the learning code:
-The following figure shows a UML secuence diagram of the E_greedy_Q_Learning_general_application.py file:
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/UML.png) 
-
 
 
 # Application of Q-Learning algorithm with E-greedy strategy in a fire evacuation for a simulated floor
