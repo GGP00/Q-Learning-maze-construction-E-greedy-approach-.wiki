@@ -41,7 +41,7 @@ function of the next state, where the input action leads to.
  the **Q(s; a)** of that pair state-action converges to the value which most truly represent its
  suitability.
 
-# Exploration vs exploitation
+## Exploration vs exploitation
 
 Or in other words, what pattern does that Q(s, a) action’s sampling follow? The answer
 to this question is easily explained with an ordinary simile. Let’s imagine a man lost in the
@@ -57,7 +57,7 @@ There are several strategies to distribute the occurrence proportion between the
 events. The choice among them depends on the problematic dealt with. The most commonly
 used and one of the most efficient of them is the one applied in this project: E-greedy.
 
-# E-greedy
+## E-greedy
 
 In this approach, the epsilon factor behaves similarly to the learning rate. At the first
 steps, the agent barely knows what to expect from the environment because of the lack of
@@ -70,5 +70,5 @@ the maximum expected Q(s, a) pair. As the agent learns and gets more confident, 
 decreases.
 The most commonly applied probability distribution starts at _epsilon_ = 0.99 and at the start of
 each episode it is reduced by a factor of 0.99 divided by the number of trials (episodes),
-until epsilon reaches 0.1. This non-zero range is necessary in case of non-static environments
+until _epsilon_ reaches 0.1. This non-zero range is necessary in case of non-static environments
 where the exploration must never end, in order to keep adapting to certain possible changes.
