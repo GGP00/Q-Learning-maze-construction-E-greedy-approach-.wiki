@@ -21,6 +21,11 @@ function of the next state, where the input action leads to.
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/qfunction.png) 
 
 * The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
+
+Q n (s, a) = (1 − α)Q p (s, a) + αQ o (s, a)
+where
+Q o (s, a) = r(s, a) + γ max
+Q(s 0 , a 0 )
 ***
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/Bellman.png) 
 ***
@@ -38,37 +43,34 @@ function of the next state, where the input action leads to.
  the **Q(s; a)** of that pair state-action converges to the value which most truly represent its
  suitability.
 
+#Exploration vs exploitation
 
+Or in other words, what pattern does that Q(s, a) action’s sampling follow? The answer
+to this question is easily explained with an ordinary simile. Let’s imagine a man lost in the
+jungle. In order to survive the man decides to explore his surroundings in search of feeding
+resources. As the man walks through the jungle and generates experience, he learns how to
+avoid dangers while successfully finding food. As a rational being, he starts to exploit that
+knowledge, that is, he utilizes the optimal policy in order to maximize the environment’s
+reward. To sum up:
+*  Exploration: random choice of any of all the possible actions a in state s.
+*  Exploitation: choice of maximum Q(s, a) for all possible actions a in state s.
 
-# Application of Q-Learning algorithm with E-greedy strategy in a fire evacuation for a simulated floor
-## (example's results)
-### Short summary
-The maze is a 2D list which simulates a grided burning room surrounded by walls and spread obstacles. The agent must reach the exit gate 'x' avoiding the fire and the obstacles through the shortest path. The learning time, for a 20x20 size (**400 states**) and a range of **8 actions** (directions), is approximately **4 minutes** thanks to the hashed searching.
+There are several strategies to distribute the occurrence proportion between these two
+events. The choice among them depends on the problematic dealt with. The most commonly
+used and one of the most efficient of them is the one applied in this project: E-greedy.
 
-### Brief visual understanding:
-**Basic information** to understand this example's content:
+#E-greedy
 
-* Fire denoted as 'f' (static: it won't spread during the learning process of the agent)
-* Obstacles represented as 'o'
-* Gate, exit or goal of the floor written as 'X'
-* The empty space is represented as '*'
-
-* Actions: up, down, right, left, upleft, downleft, upright and downright
-
-* Training starting from (1,1) which is zoomed in the left top corner
-* 2099 steps for training process
-
-**Input data** from which to learn (or technically said 'environment with its Markov's States'):
-
-***
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/input.png)
-***
-
-**Output data** once learned and inferred the optimum escaping route: EXIT 'X' REACHED!!
-
-* Sample starting point: (1,1)
-* INFERRED OPTIMAL ROUTE ('@'): [(2, 2), (3, 2), (4, 2), (5, 3), (6, 3), (7, 4), (8, 5), (9, 4), (10, 4), (11, 4), (12, 5), (13, 4), (14, 3), (15, 3), (16, 4), (17, 4), (18, 5), (19, 4)]
-
-***
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/output.png)
-***
+In this approach, the epsilon factor behaves similarly to the learning rate. At the first
+steps, the agent barely knows what to expect from the environment because of the lack of
+experience. But unlike α, _epsilon_ acts as a probability. Its magnitude is directly proportional
+to the occurrence of Q(s, a) exploitation’s method and consequently inversely proportional
+to its complementary event: Q(s, a) exploration. In each state’s transition a random
+probability sample ∈ [0, 1] determines whether the factor 1 − _epsilon_ tilts the balance towards
+the exploration as a random choice among actions or towards the exploitation, , by choosing
+the maximum expected Q(s, a) pair. As the agent learns and gets more confident, epsilon
+decreases.
+The most commonly applied probability distribution starts at _epsilon_ = 0.99 and at the start of
+each episode it is reduced by a factor of 0.99 divided by the number of trials (episodes),
+until epsilon reaches 0.1. This non-zero range is necessary in case of non-static environments
+where the exploration must never end, in order to keep adapting to certain possible changes.
