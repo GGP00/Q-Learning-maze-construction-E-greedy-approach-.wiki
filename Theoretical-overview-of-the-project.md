@@ -22,13 +22,11 @@ function of the next state, where the input action leads to.
 
 * The agent is the algorithm itself which uses its learning skills (through **Bellman's equation**):
 
-Q n (s, a) = (1 − α)Q p (s, a) + αQ o (s, a)
-where
-Q o (s, a) = r(s, a) + γ max
-Q(s 0 , a 0 )
-***
-![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/Bellman.png) 
-***
+**Q n (s, a) = (1 − α)Q p (s, a) + αQ o (s, a)**
+**where**
+**Q o (s, a) = r(s, a) + γ max**
+**Q(s 0 , a 0 )**
+
  Before starting the explanation of equation, let's clarify the used notation **n**, **p** and
  **o** sub symbol's mean as _new_, _previous_ and _observed_ respectively. To begin with, all the
  **Q(s; a)** pairs are initialized to the same neutral value in order to build a fair and accurate
@@ -43,7 +41,7 @@ Q(s 0 , a 0 )
  the **Q(s; a)** of that pair state-action converges to the value which most truly represent its
  suitability.
 
-#Exploration vs exploitation
+# Exploration vs exploitation
 
 Or in other words, what pattern does that Q(s, a) action’s sampling follow? The answer
 to this question is easily explained with an ordinary simile. Let’s imagine a man lost in the
@@ -59,7 +57,7 @@ There are several strategies to distribute the occurrence proportion between the
 events. The choice among them depends on the problematic dealt with. The most commonly
 used and one of the most efficient of them is the one applied in this project: E-greedy.
 
-#E-greedy
+# E-greedy
 
 In this approach, the epsilon factor behaves similarly to the learning rate. At the first
 steps, the agent barely knows what to expect from the environment because of the lack of
@@ -67,8 +65,8 @@ experience. But unlike α, _epsilon_ acts as a probability. Its magnitude is dir
 to the occurrence of Q(s, a) exploitation’s method and consequently inversely proportional
 to its complementary event: Q(s, a) exploration. In each state’s transition a random
 probability sample ∈ [0, 1] determines whether the factor 1 − _epsilon_ tilts the balance towards
-the exploration as a random choice among actions or towards the exploitation, , by choosing
-the maximum expected Q(s, a) pair. As the agent learns and gets more confident, epsilon
+the exploration as a random choice among actions or towards the exploitation, _epsilon_, by choosing
+the maximum expected Q(s, a) pair. As the agent learns and gets more confident, _epsilon_
 decreases.
 The most commonly applied probability distribution starts at _epsilon_ = 0.99 and at the start of
 each episode it is reduced by a factor of 0.99 divided by the number of trials (episodes),
