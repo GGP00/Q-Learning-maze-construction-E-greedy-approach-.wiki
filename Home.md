@@ -10,7 +10,7 @@
 
 * This project also offers unique visualization approaches of the learning convergence process.
 
-## This module was applied at [dynamic fire approach](https://github.com/GGP00/soba/wiki). Watch the result:
+## This module was applied at [dynamic fire approach](https://github.com/GGP00/soba/wiki):
 
 [![VIDEO](https://github.com/GGP00/img/blob/master/videosym.png)](https://www.youtube.com/watch?v=oEJvFuf9JaQ)
 
