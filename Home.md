@@ -2,7 +2,7 @@
 - [Practical example visual results](https://github.com/GGP00/Q-Learning-maze-construction-E-greedy-approach-/wiki/Practical-example-visual-results)
 - [Theoretical overview](https://github.com/GGP00/Q-Learning-maze-construction-E-greedy-approach-/wiki/Theoretical-overview)
 
-## Why?
+## Purpose
 
 * This project offers the Q-Learning algorithm implemented without using any AI library, in order to make it easy to experiment and personalize it.
 
@@ -10,5 +10,7 @@
 
 * This project also offers unique visualization approaches of the learning convergence process.
 
-### This module was applied at [dynamic fire approach](https://github.com/GGP00/soba/wiki).
+## This module was applied at [dynamic fire approach](https://github.com/GGP00/soba/wiki).
+
+[![VIDEO](https://github.com/GGP00/img/blob/master/videosym.png)](https://www.youtube.com/watch?v=oEJvFuf9JaQ)
 
