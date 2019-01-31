@@ -8,6 +8,7 @@
 
 [![VIDEO](https://github.com/GGP00/img/blob/master/videosym.png)](https://www.youtube.com/watch?v=oEJvFuf9JaQ)
 
+## Why?
 
 * This project offers the Q-Learning algorithm implemented without using any AI library, in order to make it easy to experiment and personalize it.
 
