@@ -1,6 +1,6 @@
+- [Theoretical overview](https://github.com/GGP00/Q-Learning-maze-construction-E-greedy-approach-/wiki/Theoretical-overview)
 - [Implementation analysis](https://github.com/GGP00/Q-Learning-maze-construction-E-greedy-approach-/wiki/Implementation-analysis)
 - [Practical example visual results](https://github.com/GGP00/Q-Learning-maze-construction-E-greedy-approach-/wiki/Practical-example-visual-results)
-- [Theoretical overview](https://github.com/GGP00/Q-Learning-maze-construction-E-greedy-approach-/wiki/Theoretical-overview)
 
 ## Purpose
 
