@@ -1,4 +1,5 @@
-## Q-Learning:
+## Q-Learning: 
+[(In-depth spanish lang. explanation here)](https://medium.com/@guzman.gp/introducci%C3%B3n-al-aprendizaje-por-refuerzo-con-q-learning-47e3f7cd69b4)
 ![](https://github.com/GGP00/Q-Learning-fire-evacuation-maze/blob/master/img/AI.png)
 
 Non technical explanation of the learning process with a simile: 
