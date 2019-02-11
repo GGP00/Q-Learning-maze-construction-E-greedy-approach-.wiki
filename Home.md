@@ -4,7 +4,7 @@
 
 ## Purpose
 
-### Apply this Q-Learning module at [dynamic fire approach](https://github.com/GGP00/soba/wiki):
+### Application of this Q-Learning module at [dynamic fire approach](https://github.com/GGP00/soba/wiki):
 
 ## Reasons
 
