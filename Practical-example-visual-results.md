@@ -1,4 +1,4 @@
-_**Warning:**_ In some O.S. (like MAC OS) or browsers the Unicode format changes deforming the visualizations. These results were obtained in Ubuntu Linux firefox browser.
+_**Warning:**_ In some O.S. (like MAC OS) or browsers the Unicode format changes deforming the visualizations. These results were obtained in Ubuntu Linux Firefox browser.
 ***
 
 
