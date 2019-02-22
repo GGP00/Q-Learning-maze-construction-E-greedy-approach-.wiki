@@ -1,6 +1,6 @@
 ## QLearning class:
 
-This explanations will provide a better diagram’s pseudo code
+These explanations will provide a better diagram’s pseudo code
 comprehension. Starting with the main ones:
 * _**observe reward value**_: receives the grid’s symbol stepped on and gives its respective
 reward. Its boolean’s value determinates the possible ending of the current episode.
